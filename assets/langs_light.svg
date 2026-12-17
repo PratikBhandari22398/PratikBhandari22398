@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="432" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="259" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="24" y="38" font-size="17" font-weight="700" fill="#0969da">Most Used Languages</text>
+    <text x="456" y="38" text-anchor="end" font-size="11.5" fill="#656d76">Across 12 Public Repos</text>
+    <line x1="24" y1="50" x2="456" y2="50" stroke="#d0d7de" opacity="0.7"/>
+
+    <g transform="translate(24, 68)" clip-path="url(#barClip)">
+      <rect x="0.00" y="0" width="314.30" height="10" fill="#3178c6"/>
+      <rect x="314.30" y="0" width="33.45" height="10" fill="#f1e05a"/>
+      <rect x="347.75" y="0" width="25.52" height="10" fill="#3572A5"/>
+      <rect x="373.27" y="0" width="19.30" height="10" fill="#336790"/>
+      <rect x="392.57" y="0" width="17.92" height="10" fill="#a91e50"/>
+      <rect x="410.49" y="0" width="13.99" height="10" fill="#663399"/>
+      <rect x="424.48" y="0" width="7.52" height="10" fill="#656d76"/>
+    </g>
+
+    <circle cx="28" cy="110" r="5" fill="#3178c6"/><text x="40" y="114" font-size="13.5" font-weight="600" fill="#1f2328">TypeScript</text><text x="218" y="114" text-anchor="end" font-size="13" fill="#656d76">72.8%</text>
+    <circle cx="248" cy="110" r="5" fill="#f1e05a"/><text x="260" y="114" font-size="13.5" font-weight="600" fill="#1f2328">JavaScript</text><text x="438" y="114" text-anchor="end" font-size="13" fill="#656d76">7.7%</text>
+    <circle cx="28" cy="144" r="5" fill="#3572A5"/><text x="40" y="148" font-size="13.5" font-weight="600" fill="#1f2328">Python</text><text x="218" y="148" text-anchor="end" font-size="13" fill="#656d76">5.9%</text>
+    <circle cx="248" cy="144" r="5" fill="#336790"/><text x="260" y="148" font-size="13.5" font-weight="600" fill="#1f2328">PLpgSQL</text><text x="438" y="148" text-anchor="end" font-size="13" fill="#656d76">4.5%</text>
+    <circle cx="28" cy="178" r="5" fill="#a91e50"/><text x="40" y="182" font-size="13.5" font-weight="600" fill="#1f2328">EJS</text><text x="218" y="182" text-anchor="end" font-size="13" fill="#656d76">4.1%</text>
+    <circle cx="248" cy="178" r="5" fill="#663399"/><text x="260" y="182" font-size="13.5" font-weight="600" fill="#1f2328">CSS</text><text x="438" y="182" text-anchor="end" font-size="13" fill="#656d76">3.2%</text>
+    <circle cx="28" cy="212" r="5" fill="#656d76"/><text x="40" y="216" font-size="13.5" font-weight="600" fill="#1f2328">Other</text><text x="218" y="216" text-anchor="end" font-size="13" fill="#656d76">1.7%</text>
+  </g>
+</svg>

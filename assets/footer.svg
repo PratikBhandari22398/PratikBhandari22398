@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Profile Footer Wave">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <clipPath id="clipFoot">
+      <rect width="1200" height="120" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clipFoot)">
+    <path d="M0,48 C220,104 420,4 660,52 C880,96 1040,20 1200,56 L1200,120 L0,120 Z" fill="url(#footGrad)" opacity="0.92"/>
+    <path d="M0,72 C260,26 480,108 760,64 C960,32 1080,82 1200,66 L1200,120 L0,120 Z" fill="#0f172a" opacity="0.35"/>
+    <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8" fill="#ffffff">Thanks for visiting! Star a repo or reach out to build something great together.</text>
+  </g>
+</svg>
