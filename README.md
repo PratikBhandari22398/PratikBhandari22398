@@ -20,7 +20,7 @@
 
 <div align="left">
   <a href="https://www.linkedin.com/in/pratik-bhandari-b76456280/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAwSDE0Yy0yLjc2MSAwLTUgMi4yMzktNSA1djE0YzAgMi43NjEgMi4yMzkgNSA1IDVoMTRjMi43NjIgMCA1LTIuMjM5IDUtNVY1YzAtMi43NjEtMi4yMzgtNS01LTV6TTggMTlINXYtMTFoM3YxMXpNNi41IDkuNzMyYy0uOTY2IDAtMS43NS0uNzc5LTEuNzUtMS43NXMuNzg0LTEuNzUgMS43NS0xLjc1IDEuNzUuNzc5IDEuNzUgMS43NS0uNzg0IDEuNzUtMS43NSAxLjc1ek0xOSAxOWgtM3YtNS42MDRjMC0zLjM2OC00LTMuMTEzLTQgMFYxOWgtM3YtMTFoM3YxLjc2NWMxLjM5Ni0yLjU4NiA3LTIuNzc3IDcgMi40NzZWMTh6Ii8+PC9zdmc%2B&logoColor=white" height="34" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAwaC0xNGMtMi43NjEgMC01IDIuMjM5LTUgNXYxNGMwIDIuNzYxIDIuMjM5IDUgNSA1aDE0YzIuNzYyIDAgNS0yLjIzOSA1LTV2LTE0YzAtMi43NjEtMi4yMzgtNS01LTV6bS0xMSAxOWgtM3YtMTFoM3YxMXptLTEuNS0xMi4yNjhjLS45NjYgMC0xLjc1LS43NzktMS43NS0xLjc1cy43ODQtMS43NSAxLjc1LTEuNzUgMS43NS43NzkgMS43NSAxLjc1LS43ODQgMS43NS0xLjc1IDEuNzV6bTEzLjUgMTIuMjY4aC0zdi01LjYwNGMwLTMuMzY4LTQtMy4xMTMtNCAwdjUuNjA0aC0zdi0xMWgzdjEuNzY1YzEuMzk2LTIuNTg2IDctMi43NzcgNyAyLjQ3NnY2Ljc1OXoiLz48L3N2Zz4%3D&logoColor=white" height="34" alt="LinkedIn" />
   </a>
   <a href="mailto:pratikbhandarisb517@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Gmail" />
@@ -38,7 +38,7 @@
 
 <br />
 
-## About Me
+### About Me
 
 - **Full Stack Developer & AI Engineer** building scalable web platforms, backend APIs, PWAs, and AI-powered automation tools.
 - **Computer Engineering (2023–2026)** @ Rasiklal M. Dhariwal Institute of Technology, Pune.
