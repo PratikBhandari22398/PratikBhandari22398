@@ -1,56 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-label="Pratik Bhandari Neofetch Profile Card">
-  <rect x="0.5" y="0.5" width="999" height="551" rx="14" fill="#161b22" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="572" viewBox="0 0 1020 572" role="img" aria-label="Pratik Bhandari Neofetch Profile Card">
+  <rect x="0.5" y="0.5" width="1019" height="571" rx="14" fill="#161b22" stroke="#30363d"/>
 
   <!-- Terminal titlebar -->
   <circle cx="24" cy="22" r="5.5" fill="#ff5f56"/>
   <circle cx="42" cy="22" r="5.5" fill="#ffbd2e"/>
   <circle cx="60" cy="22" r="5.5" fill="#27c93f"/>
-  <text x="500" y="26" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">pratik@bhandari — zsh — neofetch --github</text>
-  <line x1="1" y1="36" x2="999" y2="36" stroke="#30363d" opacity="0.65"/>
+  <text x="510" y="26" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">pratik@bhandari — zsh — neofetch --github</text>
+  <line x1="1" y1="36" x2="1019" y2="36" stroke="#30363d" opacity="0.65"/>
 
   <g font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
-    <text x="24" y="74" xml:space="preserve" fill="#c9d1d9">                          -+                  </text>
-    <text x="24" y="94" xml:space="preserve" fill="#c9d1d9">                         -M*                  </text>
-    <text x="24" y="114" xml:space="preserve" fill="#c9d1d9">                         -MM+                 </text>
-    <text x="24" y="134" xml:space="preserve" fill="#c9d1d9">                          -%%*                </text>
-    <text x="24" y="154" xml:space="preserve" fill="#c9d1d9">                           +*+                </text>
-    <text x="24" y="174" xml:space="preserve" fill="#c9d1d9">                 +****+ :: %+                 </text>
-    <text x="24" y="194" xml:space="preserve" fill="#c9d1d9">              -*%MMM%M%*:::*+::               </text>
-    <text x="24" y="214" xml:space="preserve" fill="#c9d1d9">            --%MMMM%%MM-:::**:::              </text>
-    <text x="24" y="234" xml:space="preserve" fill="#c9d1d9">           @@MMMMMMMMMM+::*@-:::-++           </text>
-    <text x="24" y="254" xml:space="preserve" fill="#c9d1d9">           %M*%%MMMMMMM+:+@*:::: ++           </text>
-    <text x="24" y="274" xml:space="preserve" fill="#c9d1d9">         *%M%*++++****+::: *+M-:: ::          </text>
-    <text x="24" y="294" xml:space="preserve" fill="#c9d1d9">          -+*%%%%%%**+:::::-*%:: :            </text>
-    <text x="24" y="314" xml:space="preserve" fill="#c9d1d9">    --------+%*- -+++--:::-@M :               </text>
-    <text x="24" y="334" xml:space="preserve" fill="#c9d1d9">    ---------+%M%***M@M ::%MM:                </text>
-    <text x="24" y="354" xml:space="preserve" fill="#c9d1d9">               +%@@@@@%: ++++                 </text>
-    <text x="24" y="374" xml:space="preserve" fill="#c9d1d9">                 +*****:: --                  </text>
-    <text x="24" y="394" xml:space="preserve" fill="#c9d1d9">                 -%%%%*  :                    </text>
-    <text x="24" y="414" xml:space="preserve" fill="#c9d1d9">                **%-***   -:                  </text>
-    <text x="24" y="434" xml:space="preserve" fill="#c9d1d9">              ++++*+%+*-                      </text>
-    <text x="24" y="454" xml:space="preserve" fill="#c9d1d9">             -MMM*MMM%M:::::                  </text>
-    <text x="24" y="474" xml:space="preserve" fill="#c9d1d9">             -%%%+%%%MM:::::::                </text>
-    <text x="24" y="494" xml:space="preserve" fill="#c9d1d9">              :::::::::::::::::               </text>
-    <text x="408" y="54" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">pratik@bhandari</tspan> <tspan fill="#484f58">------------------------------------------------</tspan></text>
-    <text x="408" y="74" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">OS:</tspan> <tspan fill="#484f58">...............................</tspan> <tspan fill="#79c0ff">Windows 11, Linux, Android</tspan></text>
-    <text x="408" y="94" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Uptime:</tspan> <tspan fill="#484f58">............................</tspan> <tspan fill="#79c0ff">1 year, 9 months, 24 days</tspan></text>
-    <text x="408" y="114" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Location:</tspan> <tspan fill="#484f58">...........................</tspan> <tspan fill="#79c0ff">Maharashtra, India (IST)</tspan></text>
-    <text x="408" y="134" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Role:</tspan> <tspan fill="#484f58">.....................</tspan> <tspan fill="#79c0ff">Full Stack Developer &amp; AI Engineer</tspan></text>
-    <text x="408" y="154" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Education:</tspan> <tspan fill="#484f58">..............</tspan> <tspan fill="#79c0ff">Diploma in Computer Engg (2023-2026)</tspan></text>
-    <text x="408" y="174" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Experience:</tspan> <tspan fill="#484f58">..............</tspan> <tspan fill="#79c0ff">Full-Stack Intern @ RbTech Services</tspan></text>
-    <text x="408" y="194" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">IDE:</tspan> <tspan fill="#484f58">.........................</tspan> <tspan fill="#79c0ff">VS Code, Cursor, Android Studio</tspan></text>
-    <text x="408" y="234" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Languages.Code:</tspan> <tspan fill="#484f58">....</tspan> <tspan fill="#79c0ff">TypeScript, JavaScript, Python, Java, C++</tspan></text>
-    <text x="408" y="254" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Stack.Web:</tspan> <tspan fill="#484f58">.........</tspan> <tspan fill="#79c0ff">React, Next.js, Node.js, Express, FastAPI</tspan></text>
-    <text x="408" y="274" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Stack.Database:</tspan> <tspan fill="#484f58">.........</tspan> <tspan fill="#79c0ff">PostgreSQL, Supabase, MongoDB, MySQL</tspan></text>
-    <text x="408" y="294" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Focus.AI:</tspan> <tspan fill="#484f58">..............</tspan> <tspan fill="#79c0ff">Gemini AI, Agentic Workflows, OCR, ML</tspan></text>
-    <text x="408" y="334" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">- Contact</tspan> <tspan fill="#484f58">------------------------------------------------------</tspan></text>
-    <text x="408" y="354" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Email:</tspan> <tspan fill="#484f58">.........................</tspan> <tspan fill="#79c0ff">pratikbhandarisb517@gmail.com</tspan></text>
-    <text x="408" y="374" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">LinkedIn:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#79c0ff">in/pratik-bhandari-b76456280</tspan></text>
-    <text x="408" y="394" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Instagram:</tspan> <tspan fill="#484f58">............................</tspan> <tspan fill="#79c0ff">@pratik_bhandari223988</tspan></text>
-    <text x="408" y="414" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">GitHub:</tspan> <tspan fill="#484f58">.......................</tspan> <tspan fill="#79c0ff">github.com/PratikBhandari22398</tspan></text>
-    <text x="408" y="454" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">- GitHub Stats</tspan> <tspan fill="#484f58">-------------------------------------------------</tspan></text>
-    <text x="408" y="474" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Repos &amp; Stars:</tspan> <tspan fill="#484f58">.......</tspan> <tspan fill="#79c0ff">12 Public Repos | 7 Stars | 4 Followers</tspan></text>
-    <text x="408" y="494" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Activity:</tspan> <tspan fill="#484f58">..................</tspan> <tspan fill="#79c0ff">164 Contribs | 92 Commits | 2 PRs</tspan></text>
-    <text x="408" y="514" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Top Languages:</tspan> <tspan fill="#484f58">..........</tspan> <tspan fill="#79c0ff">TS (72.8%), JS (7.7%), Python (5.9%)</tspan></text>
+    <text x="24" y="84" xml:space="preserve" fill="#c9d1d9">                          -+                  </text>
+    <text x="24" y="104" xml:space="preserve" fill="#c9d1d9">                         -M*                  </text>
+    <text x="24" y="124" xml:space="preserve" fill="#c9d1d9">                         -MM+                 </text>
+    <text x="24" y="144" xml:space="preserve" fill="#c9d1d9">                          -%%*                </text>
+    <text x="24" y="164" xml:space="preserve" fill="#c9d1d9">                           +*+                </text>
+    <text x="24" y="184" xml:space="preserve" fill="#c9d1d9">                 +****+ :: %+                 </text>
+    <text x="24" y="204" xml:space="preserve" fill="#c9d1d9">              -*%MMM%M%*:::*+::               </text>
+    <text x="24" y="224" xml:space="preserve" fill="#c9d1d9">            --%MMMM%%MM-:::**:::              </text>
+    <text x="24" y="244" xml:space="preserve" fill="#c9d1d9">           @@MMMMMMMMMM+::*@-:::-++           </text>
+    <text x="24" y="264" xml:space="preserve" fill="#c9d1d9">           %M*%%MMMMMMM+:+@*:::: ++           </text>
+    <text x="24" y="284" xml:space="preserve" fill="#c9d1d9">         *%M%*++++****+::: *+M-:: ::          </text>
+    <text x="24" y="304" xml:space="preserve" fill="#c9d1d9">          -+*%%%%%%**+:::::-*%:: :            </text>
+    <text x="24" y="324" xml:space="preserve" fill="#c9d1d9">    --------+%*- -+++--:::-@M :               </text>
+    <text x="24" y="344" xml:space="preserve" fill="#c9d1d9">    ---------+%M%***M@M ::%MM:                </text>
+    <text x="24" y="364" xml:space="preserve" fill="#c9d1d9">               +%@@@@@%: ++++                 </text>
+    <text x="24" y="384" xml:space="preserve" fill="#c9d1d9">                 +*****:: --                  </text>
+    <text x="24" y="404" xml:space="preserve" fill="#c9d1d9">                 -%%%%*  :                    </text>
+    <text x="24" y="424" xml:space="preserve" fill="#c9d1d9">                **%-***   -:                  </text>
+    <text x="24" y="444" xml:space="preserve" fill="#c9d1d9">              ++++*+%+*-                      </text>
+    <text x="24" y="464" xml:space="preserve" fill="#c9d1d9">             -MMM*MMM%M:::::                  </text>
+    <text x="24" y="484" xml:space="preserve" fill="#c9d1d9">             -%%%+%%%MM:::::::                </text>
+    <text x="24" y="504" xml:space="preserve" fill="#c9d1d9">              :::::::::::::::::               </text>
+    <text x="408" y="54" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">pratik@bhandari</tspan> <tspan fill="#484f58">----------------------------------------------------</tspan></text>
+    <text x="408" y="74" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">OS:</tspan> <tspan fill="#484f58">...................................</tspan> <tspan fill="#79c0ff">Windows 11, Linux, Android</tspan></text>
+    <text x="408" y="94" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Uptime:</tspan> <tspan fill="#484f58">................................</tspan> <tspan fill="#79c0ff">1 year, 9 months, 24 days</tspan></text>
+    <text x="408" y="114" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Location:</tspan> <tspan fill="#484f58">.........................</tspan> <tspan fill="#79c0ff">Pune, Maharashtra, India (IST)</tspan></text>
+    <text x="408" y="134" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Role:</tspan> <tspan fill="#484f58">.............</tspan> <tspan fill="#79c0ff">Full Stack Developer, AI Engineer &amp; Freelancer</tspan></text>
+    <text x="408" y="154" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">B.Tech:</tspan> <tspan fill="#484f58">...........</tspan> <tspan fill="#79c0ff">Computer Engg @ Nutan College (NCER), Talegaon</tspan></text>
+    <text x="408" y="174" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Diploma:</tspan> <tspan fill="#484f58">.................</tspan> <tspan fill="#79c0ff">Computer Engg @ RMDIT, Pune (2023-2026)</tspan></text>
+    <text x="408" y="194" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Experience:</tspan> <tspan fill="#484f58">.............</tspan> <tspan fill="#79c0ff">Freelancer &amp; Ex-Intern @ RbTech Services</tspan></text>
+    <text x="408" y="214" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">IDE:</tspan> <tspan fill="#484f58">.............................</tspan> <tspan fill="#79c0ff">VS Code, Cursor, Android Studio</tspan></text>
+    <text x="408" y="254" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Languages.Code:</tspan> <tspan fill="#484f58">........</tspan> <tspan fill="#79c0ff">TypeScript, JavaScript, Python, Java, C++</tspan></text>
+    <text x="408" y="274" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Stack.Web:</tspan> <tspan fill="#484f58">.............</tspan> <tspan fill="#79c0ff">React, Next.js, Node.js, Express, FastAPI</tspan></text>
+    <text x="408" y="294" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Stack.Database:</tspan> <tspan fill="#484f58">.............</tspan> <tspan fill="#79c0ff">PostgreSQL, Supabase, MongoDB, MySQL</tspan></text>
+    <text x="408" y="314" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Focus.AI:</tspan> <tspan fill="#484f58">..................</tspan> <tspan fill="#79c0ff">Gemini AI, Agentic Workflows, OCR, ML</tspan></text>
+    <text x="408" y="354" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">- Contact</tspan> <tspan fill="#484f58">----------------------------------------------------------</tspan></text>
+    <text x="408" y="374" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Email:</tspan> <tspan fill="#484f58">.............................</tspan> <tspan fill="#79c0ff">pratikbhandarisb517@gmail.com</tspan></text>
+    <text x="408" y="394" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">LinkedIn:</tspan> <tspan fill="#484f58">...........................</tspan> <tspan fill="#79c0ff">in/pratik-bhandari-b76456280</tspan></text>
+    <text x="408" y="414" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Instagram:</tspan> <tspan fill="#484f58">................................</tspan> <tspan fill="#79c0ff">@pratik_bhandari223988</tspan></text>
+    <text x="408" y="434" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">GitHub:</tspan> <tspan fill="#484f58">...........................</tspan> <tspan fill="#79c0ff">github.com/PratikBhandari22398</tspan></text>
+    <text x="408" y="474" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">- GitHub Stats</tspan> <tspan fill="#484f58">-----------------------------------------------------</tspan></text>
+    <text x="408" y="494" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Repos &amp; Stars:</tspan> <tspan fill="#484f58">...........</tspan> <tspan fill="#79c0ff">12 Public Repos | 7 Stars | 4 Followers</tspan></text>
+    <text x="408" y="514" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Activity:</tspan> <tspan fill="#484f58">......................</tspan> <tspan fill="#79c0ff">164 Contribs | 92 Commits | 2 PRs</tspan></text>
+    <text x="408" y="534" xml:space="preserve"><tspan fill="#484f58">. </tspan><tspan fill="#ffa657" font-weight="600">Top Languages:</tspan> <tspan fill="#484f58">..............</tspan> <tspan fill="#79c0ff">TS (72.8%), JS (7.7%), Python (5.9%)</tspan></text>
   </g>
 </svg>

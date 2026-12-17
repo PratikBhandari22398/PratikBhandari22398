@@ -357,7 +357,7 @@ def make_banner_svg() -> str:
 
     <!-- Main Name & Role -->
     <text x="600" y="138" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="3.5" fill="url(#titleGrad)">PRATIK BHANDARI</text>
-    <text x="600" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="1" fill="#67e8f9">Full Stack Developer &amp; AI Engineer</text>
+    <text x="600" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21.5" font-weight="600" letter-spacing="0.8" fill="#67e8f9">Full Stack Developer  •  AI Engineer  •  Freelancer</text>
 
     <!-- Core Pillars -->
     <text x="600" y="246" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600" letter-spacing="2.2" fill="#e2e8f0">NEXT.JS  •  TYPESCRIPT  •  NODE.JS  •  PYTHON  •  AGENTIC AI</text>
@@ -381,10 +381,11 @@ def make_neofetch_svg(mode: str, m: dict) -> str:
         ("header", "pratik@bhandari", ""),
         ("kv", "OS", "Windows 11, Linux, Android"),
         ("kv", "Uptime", m["uptime"]),
-        ("kv", "Location", "Maharashtra, India (IST)"),
-        ("kv", "Role", "Full Stack Developer & AI Engineer"),
-        ("kv", "Education", "Diploma in Computer Engg (2023-2026)"),
-        ("kv", "Experience", "Full-Stack Intern @ RbTech Services"),
+        ("kv", "Location", "Pune, Maharashtra, India (IST)"),
+        ("kv", "Role", "Full Stack Developer, AI Engineer & Freelancer"),
+        ("kv", "B.Tech", "Computer Engg @ Nutan College (NCER), Talegaon"),
+        ("kv", "Diploma", "Computer Engg @ RMDIT, Pune (2023-2026)"),
+        ("kv", "Experience", "Freelancer & Ex-Intern @ RbTech Services"),
         ("kv", "IDE", "VS Code, Cursor, Android Studio"),
         ("blank", "", ""),
         ("kv", "Languages.Code", "TypeScript, JavaScript, Python, Java, C++"),
@@ -404,13 +405,13 @@ def make_neofetch_svg(mode: str, m: dict) -> str:
         ("kv", "Top Languages", top_langs),
     ]
 
-    total_cols = 64
+    total_cols = 68
     line_height = 20
     start_y = 54
     right_x = 408
 
     ascii_elems = []
-    ascii_start_y = start_y + 20
+    ascii_start_y = start_y + 30
     for idx, line in enumerate(ASCII_OCTOCAT):
         y = ascii_start_y + idx * line_height
         escaped = html.escape(line)
@@ -445,15 +446,15 @@ def make_neofetch_svg(mode: str, m: dict) -> str:
     ascii_block = "\n    ".join(ascii_elems)
     info_block = "\n    ".join(info_elems)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-label="Pratik Bhandari Neofetch Profile Card">
-  <rect x="0.5" y="0.5" width="999" height="551" rx="14" fill="{t["card_bg"]}" stroke="{t["border"]}"/>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="572" viewBox="0 0 1020 572" role="img" aria-label="Pratik Bhandari Neofetch Profile Card">
+  <rect x="0.5" y="0.5" width="1019" height="571" rx="14" fill="{t["card_bg"]}" stroke="{t["border"]}"/>
 
   <!-- Terminal titlebar -->
   <circle cx="24" cy="22" r="5.5" fill="#ff5f56"/>
   <circle cx="42" cy="22" r="5.5" fill="#ffbd2e"/>
   <circle cx="60" cy="22" r="5.5" fill="#27c93f"/>
-  <text x="500" y="26" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="{t["muted"]}">pratik@bhandari — zsh — neofetch --github</text>
-  <line x1="1" y1="36" x2="999" y2="36" stroke="{t["border"]}" opacity="0.65"/>
+  <text x="510" y="26" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="{t["muted"]}">pratik@bhandari — zsh — neofetch --github</text>
+  <line x1="1" y1="36" x2="1019" y2="36" stroke="{t["border"]}" opacity="0.65"/>
 
   <g font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
     {ascii_block}

@@ -109,7 +109,7 @@
 
     <!-- Main Name & Role -->
     <text x="600" y="138" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="3.5" fill="url(#titleGrad)">PRATIK BHANDARI</text>
-    <text x="600" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="1" fill="#67e8f9">Full Stack Developer &amp; AI Engineer</text>
+    <text x="600" y="176" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21.5" font-weight="600" letter-spacing="0.8" fill="#67e8f9">Full Stack Developer  •  AI Engineer  •  Freelancer</text>
 
     <!-- Core Pillars -->
     <text x="600" y="246" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600" letter-spacing="2.2" fill="#e2e8f0">NEXT.JS  •  TYPESCRIPT  •  NODE.JS  •  PYTHON  •  AGENTIC AI</text>

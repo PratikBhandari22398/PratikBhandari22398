@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Pratik Bhandari - Full Stack Developer & AI Engineer" />
+  <img src="./assets/banner.svg" width="100%" alt="Pratik Bhandari - Full Stack Developer, AI Engineer and Freelancer" />
 </div>
 
 <br />
@@ -40,9 +40,10 @@
 
 ### About Me
 
-- **Full Stack Developer & AI Engineer** building scalable web platforms, backend APIs, PWAs, and AI-powered automation tools.
-- **Computer Engineering (2023–2026)** @ Rasiklal M. Dhariwal Institute of Technology, Pune.
-- **Former Full-Stack Web Developer Intern** @ **RbTech Services**, shipping production Node.js, Express, and MongoDB systems.
+- **Full Stack Developer, AI Engineer & Freelancer** building scalable web platforms, backend APIs, PWAs, and AI-powered automation tools.
+- **Currently Pursuing B.Tech in Computer Engineering** @ **Nutan College of Engineering and Research (NCER), Talegaon, Pune**.
+- **Diploma in Computer Engineering (2023–2026)** @ **Rasiklal M. Dhariwal Institute of Technology, Pune**.
+- **Freelancer & Former Full-Stack Web Developer Intern** @ **RbTech Services**, shipping production Node.js, Express, Next.js, and PostgreSQL/MongoDB systems.
 - **Core Strengths:** End-to-end architecture with **Next.js, TypeScript, React, Node.js, Python, FastAPI, PostgreSQL/Supabase, MongoDB**, and **Gemini AI**.
 - **For Clients & Teams:** Available for **freelance web/AI builds, MVPs, and software engineering roles** — reliable delivery, clean UI, and production-ready backends.
 - **Direct Contact:** [pratikbhandarisb517@gmail.com](mailto:pratikbhandarisb517@gmail.com)
